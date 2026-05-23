@@ -1,0 +1,7 @@
+__pycache__/
+.env
+.git/
+*.py[cod]
+*$py.class
+__init__.py
+mgit.egg-info/

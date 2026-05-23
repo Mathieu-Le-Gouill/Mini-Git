@@ -1,0 +1,6 @@
+__pycache__/
+.env
+.git/
+.gitignore
+__init__.py
+mgit.egg-info/
